@@ -1,0 +1,31 @@
+# Sonic the Hedgehog 2, Rev B (Sonic Compilation), CRC32 F23AD4B3
+[game]
+output_prefix = "sonic2"
+discovery_files = ["sonic2.disasm_labels.toml", "sonic2.disasm_jumptables.toml"]
+
+[ram_layout]
+game_mode      = 0xFFF600
+vint_runcount  = 0xFFFE0C
+vint_routine   = 0xFFF62A
+plc_pending    = 0x000000
+initial_ssp    = 0xFFFE00
+vbla_stack     = 0xFFFE00
+intr_stack     = 0xFFFE00
+player_object  = 0xFFB000
+level_modes    = [0x08, 0x0C]
+
+[functions]
+extra = [
+    0x000206,
+    0x0003CE,
+    0x000D06,
+    0x000D36,
+    0x000F1C,
+    0x00519C,
+    0x0051F0,
+    0x009DB6,
+    0x0132D2,
+    0x016674,
+    0x03802C,
+    0x03B0A2,
+]

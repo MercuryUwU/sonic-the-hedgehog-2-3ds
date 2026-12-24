@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "rom_sha256": [
+    "568e5e9557c4c1ef67305fcda429ce503149144e80de6f9aba80e709a8fcde66"
+  ],
+  "images": [
+    {
+      "segments": [
+        {
+          "kind": "saxman",
+          "offset": "0xec0e8",
+          "size": "0xf64"
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "kind": "raw",
+          "offset": "0x2ca",
+          "size": "0x26"
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "kind": "raw",
+          "offset": "0x2ca",
+          "size": "0x26"
+        },
+        {
+          "kind": "raw",
+          "offset": "0x2ee",
+          "size": 1,
+          "destination": 0
+        }
+      ]
+    }
+  ],
+  "software_images": [
+    {
+      "signature": "f3ed56c3",
+      "size": "0x1e67",
+      "runtime_copies": [
+        {
+          "source": "0x66",
+          "destination": 0,
+          "size": 7
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+GAME_SRC :=
+PORT_NAME := Sonic2
+PORT_TITLE := Sonic The Hedgehog 2
+PORT_CODE := CTR-P-SNC2
+PORT_UID := 0xF8D02
