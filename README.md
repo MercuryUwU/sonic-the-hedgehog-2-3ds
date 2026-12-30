@@ -8,7 +8,7 @@ The Genesis game, recompiled to run directly on the New 3DS. It is not an emulat
 
 ## Download
 
-- [Download 1.0 (.zip)](downloads/Sonic2-3DS-v1.0.zip): `.cia` for FBI and `.3dsx` for the Homebrew Launcher.
+- [Download 1.0 (.zip)](https://github.com/MercuryUwU/sonic-the-hedgehog-2-3ds/raw/main/downloads/Sonic2-3DS-v1.0.zip): `.cia` for FBI and `.3dsx` for the Homebrew Launcher.
 
 **No ROM is included.** You need your own copy: Sonic The Hedgehog 2, Rev B (the Sonic Compilation version), 1 MB, CRC32 `F23AD4B3`. The common Rev A does not work.
 
